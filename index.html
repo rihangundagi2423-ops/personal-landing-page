@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Landing Page</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            padding: 25px;
+            background: #101827;
+        }
+
+        header h2 {
+            color: #00e5ff;
+        }
+
+        .hero {
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #00e5ff;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin: 15px;
+            line-height: 1.6;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: #00e5ff;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+
+        .about {
+            background: white;
+            color: #222;
+            padding: 45px 20px;
+        }
+
+        .about h2, .skills h2 {
+            margin-bottom: 20px;
+        }
+
+        .skills {
+            padding: 45px 20px;
+        }
+
+        .skill-box {
+            display: inline-block;
+            background: #243b55;
+            padding: 15px 25px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        footer {
+            padding: 20px;
+            background: #101827;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+    </header>
+
+    <section class="hero">
+        <h1>Hello, I'm <Rihan>Your Name</Rihan></h1>
+        <p>Welcome to my personal landing page!</p>
+        <p>I am a student who loves learning new technologies.</p>
+        <button onclick="showMessage()">Say Hello</button>
+    </section>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>My name is Rihan. I am a student.
+        I am interested in technology, programming
+        and web development.</p>
+    </section>
+
+    <section class="skills">
+        <h2>My Skills</h2>
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">Python</div>
+    </section>
+
+    <footer>
+        <p>© 2026 My Personal Website</p>
+    </footer>
+
+    <script>
+        function showMessage() {
+            alert("Hello! Thank you for visiting my website.");
+        }
+    </script>
+
+</body>
+</html>
